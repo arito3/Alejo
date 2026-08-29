@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestros momentos</title>
+    <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">🪐ALEJO</div>
+
+        <nav>
+
+            <a href="index.html" class="btn chakra-hover">Inicio</a>
+            <a href="nuestra-historia.html" class="btn chakra-hover">Linda Historia</a>
+            <a href="carta.html" class="btn chakra-hover">Carta</a>
+
+        </nav>
+
+    </header>
+
+
+    <section class="page">
+
+        <p class="small-title">MISIÓN Nº 02</p>
+
+        <h1>Nuestros momentos</h1>
+
+        <p class="intro">
+            Algunos recuerdos merecen convertirse en eternos.
+        </p>
+
+
+        <div class="gallery">
+
+            <div class="memory">
+
+                <img src="whats.jpg" alt="Tu Mundo" onclick="abrirFoto(this.src)">
+
+                <div class="memory-text">
+
+                    <h2>Tu mundo</h2>
+
+                    <p>
+                        Me dijiste cuáles eran tus canciones favoritas y, 
+                        sin darte cuenta, me dejaste entrar a una pequeña parte de tu mundo. 
+                        Empecé a conocer aquello que te hacía sentir,
+                        pensar y disfrutar, y de cierto modo,
+                        ese mundo también terminó trayéndome felicidad a mí. 
+                        Me encanta haber podido descubrirte un poquito más
+                        a través de las canciones que amas.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory">
+
+                <img src="rave.jpg" alt="Rave" onclick="abrirFoto(this.src)">
+
+                <div class="memory-text">
+
+                    <h2>Conociendo tu esencia</h2>
+
+                    <p>
+                        Estuvimos escuchando batallas de freestyle y, entre rimas,
+                        respuestas y momentos que compartimos, 
+                        me dejaste conocer un poquito más de tu esencia. 
+                        Fue bonito descubrir otra parte de ti, esas cosas que disfrutas 
+                        y que quizás no todos tienen la oportunidad de conocer. 
+                        Y creo que eso es algo que me encanta de nosotros, es decir,
+                        poder descubrirte poco a poco.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory">
+
+                <img src="ale.jpeg" alt="Alejo" onclick="abrirFoto(this.src)">
+
+                <div class="memory-text">
+
+                    <h2>Esa foto</h2>
+
+                    <p>
+                        Cuando me mandaste esa foto no sabía que iba a quedar 
+                        tan obsesionada con ella durante tanto tiempo. 
+                        Te veías tan lindo como siempre, pero había algo en esa foto 
+                        que simplemente me encantó. Creo que la prueba está en que 
+                        todavía puedo recordar perfectamente lo mucho que me gustó verte así. ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <a href="carta.html" class="btn">
+            Hay algo que quiero decirte... 💌
+        </a>
+
+    </section>
+
+    <!-- 🖼️ Visor de fotografías -->
+
+    <div id="visorFoto" class="visor-foto" onclick="cerrarFoto()">
+
+    <button class="cerrar-foto" onclick="cerrarFoto(event)">
+        ×
+    </button>
+
+    <img id="fotoGrande" src="" alt="Foto ampliada">
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

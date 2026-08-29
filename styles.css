@@ -1,0 +1,1096 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    background:
+        radial-gradient(circle at top right, #5c0b0b, transparent 35%),
+        radial-gradient(circle at bottom left, #151515, transparent 40%),
+        #090909;
+
+    color: white;
+
+    font-family: 'Inter', sans-serif;
+
+    min-height: 100vh;
+
+}
+
+
+/* HEADER */
+
+header {
+
+    height: 80px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 7%;
+
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+
+    background: rgba(5,5,5,0.8);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+.logo {
+
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 24px;
+
+    letter-spacing: 2px;
+
+}
+
+
+nav {
+
+    display: flex;
+
+    gap: 30px;
+
+}
+
+
+nav a {
+
+    color: #ddd;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+}
+
+
+nav a:hover {
+
+    color: #ff5722;
+
+}
+
+
+/* HERO */
+
+.hero {
+
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 8%;
+
+}
+
+
+.hero-content {
+
+    max-width: 650px;
+
+}
+
+
+.small-title {
+
+    color: #ff5722;
+
+    letter-spacing: 5px;
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero h1 {
+
+    font-family: 'Oswald', sans-serif;
+
+    font-size: clamp(55px, 8vw, 100px);
+
+    line-height: 0.95;
+
+    text-transform: uppercase;
+
+}
+
+
+.hero h1 span {
+
+    color: #ff5722;
+
+}
+
+
+.description {
+
+    color: #aaa;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    margin: 30px 0;
+
+    max-width: 560px;
+
+}
+
+
+/* BUTTON */
+
+.btn {
+
+    display: inline-block;
+
+    padding: 15px 28px;
+
+    background: #e64a19;
+
+    color: white;
+
+    text-decoration: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+
+.btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 30px rgba(230,74,25,0.3);
+
+}
+
+
+/* SYMBOL */
+
+.hero-symbol {
+
+    width: 350px;
+
+    height: 350px;
+
+    border: 1px solid rgba(255,87,34,0.3);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    animation: float 4s ease-in-out infinite;
+
+}
+
+
+.leaf-symbol {
+
+    font-size: 70px;
+
+    color: #ff5722;
+
+}
+
+
+@keyframes float {
+
+    0%, 100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-15px);
+
+    }
+
+}
+
+
+/* QUOTE */
+
+.quote {
+
+    padding: 80px 15%;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+
+}
+
+
+.quote p {
+
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 30px;
+
+    line-height: 1.4;
+
+}
+
+
+.quote span {
+
+    display: block;
+
+    color: #ff5722;
+
+    margin-top: 20px;
+
+}
+
+
+/* GENERAL PAGE */
+
+.page {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 30px;
+
+}
+
+
+.page h1 {
+
+    font-family: 'Oswald', sans-serif;
+
+    font-size: 70px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+
+}
+
+
+.intro {
+
+    color: #aaa;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    max-width: 650px;
+
+    margin-bottom: 70px;
+
+}
+
+
+/* TIMELINE */
+
+.timeline {
+
+    border-left: 2px solid #e64a19;
+
+    padding-left: 40px;
+
+    margin-bottom: 70px;
+
+}
+
+
+.timeline-item {
+
+    display: flex;
+
+    gap: 30px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.timeline-number {
+
+    color: #ff5722;
+
+    font-family: 'Oswald';
+
+    font-size: 30px;
+
+}
+
+
+.timeline-item h2 {
+
+    margin-bottom: 15px;
+
+}
+
+
+.timeline-item p {
+
+    color: #aaa;
+
+    line-height: 1.8;
+
+}
+
+
+/* GALLERY */
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.memory {
+
+    background: #111;
+
+    border: 1px solid #222;
+
+    transition: 0.3s;
+
+}
+
+
+.memory:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #e64a19;
+
+}
+
+
+.memory img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+
+}
+
+
+.memory-text {
+
+    padding: 25px;
+
+}
+
+
+.memory-text h2 {
+
+    margin-bottom: 10px;
+
+}
+
+
+.memory-text p {
+
+    color: #999;
+
+    line-height: 1.6;
+
+}
+
+
+/* LETTER */
+
+.letter-page {
+
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 80px 20px;
+
+}
+
+
+.letter {
+
+    max-width: 750px;
+
+    background: #111;
+
+    border: 1px solid #292929;
+
+    padding: 70px;
+
+    position: relative;
+
+    box-shadow: 0 20px 80px rgba(0,0,0,0.5);
+
+}
+
+
+.letter h1 {
+
+    font-family: 'Oswald';
+
+    font-size: 55px;
+
+    margin-bottom: 40px;
+
+}
+
+
+.letter p {
+
+    color: #ccc;
+
+    font-size: 17px;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+
+}
+
+
+.letter strong {
+
+    color: #ff5722;
+
+}
+
+
+.kunai {
+
+    position: absolute;
+
+    right: 30px;
+
+    top: 25px;
+
+    font-size: 35px;
+
+}
+
+
+.final-message {
+
+    font-family: 'Oswald';
+
+    font-size: 35px !important;
+
+    color: #ff5722 !important;
+
+    margin-top: 50px;
+
+}
+
+
+.signature {
+
+    text-align: right;
+
+    font-style: italic;
+
+}
+
+
+/* SURPRISE */
+
+.surprise {
+
+    display: none;
+
+    margin-top: 40px;
+
+    padding: 30px;
+
+    border: 1px solid #e64a19;
+
+    text-align: center;
+
+    animation: appear 0.6s ease;
+
+}
+
+
+.surprise h2 {
+
+    color: #ff5722;
+
+    margin-bottom: 15px;
+
+}
+
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.9);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    header {
+
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+    nav {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero {
+
+        text-align: center;
+
+        justify-content: center;
+
+    }
+
+    .hero-symbol {
+
+        display: none;
+
+    }
+
+    .gallery {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .page h1 {
+
+        font-size: 50px;
+
+    }
+
+    .letter {
+
+        padding: 35px;
+
+    }
+
+}
+/* =========================================
+   🍃 HOJAS DE KONOHA CAYENDO
+========================================= */
+
+#hojas-konoha {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 999;
+
+}
+
+
+/* Cada hoja */
+
+.hoja {
+
+    position: absolute;
+
+    top: -60px;
+
+    font-size: 25px;
+
+    opacity: 0;
+
+    animation-name: caerHoja;
+
+    animation-timing-function: linear;
+
+    animation-iteration-count: infinite;
+
+    filter: drop-shadow(0 0 5px rgba(255, 87, 34, 0.4));
+
+}
+
+
+/* Animación */
+
+@keyframes caerHoja {
+
+    0% {
+
+        transform:
+            translateY(-60px)
+            translateX(0)
+            rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    10% {
+
+        opacity: 0.9;
+
+    }
+
+    50% {
+
+        transform:
+            translateY(50vh)
+            translateX(100px)
+            rotate(180deg);
+
+        opacity: 0.8;
+
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            translateX(-100px)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* =========================================
+   🔥 EFECTO CHAKRA / FUEGO
+========================================= */
+
+.chakra-hover {
+
+    position: relative;
+
+    transition:
+        transform 0.3s ease,
+        color 0.3s ease;
+
+}
+
+
+/* Brillo alrededor */
+
+.chakra-hover::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 0;
+    height: 0;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 87, 34, 0.45),
+            rgba(255, 87, 34, 0.15),
+            transparent 70%
+        );
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+
+        width 0.4s ease,
+        height 0.4s ease,
+        opacity 0.4s ease;
+
+}
+
+
+/* Cuando pasamos el mouse */
+
+.chakra-hover:hover {
+
+    transform: translateY(-3px);
+
+    color: #ff7043;
+
+    text-shadow:
+        0 0 5px rgba(255, 87, 34, 0.6),
+        0 0 15px rgba(255, 87, 34, 0.5),
+        0 0 30px rgba(255, 87, 34, 0.3);
+
+}
+
+
+.chakra-hover:hover::before {
+
+    width: 150px;
+
+    height: 150px;
+
+    opacity: 1;
+
+}
+
+
+/* =========================================
+   🔥 CHAKRA EN LOS BOTONES
+========================================= */
+
+.btn.chakra-hover {
+
+    overflow: visible;
+
+}
+
+
+.btn.chakra-hover::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: -5px;
+
+    border-radius: inherit;
+
+    border: 1px solid transparent;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: 0.3s;
+
+}
+
+
+.btn.chakra-hover:hover::after {
+
+    opacity: 1;
+
+    border-color: rgba(255, 87, 34, 0.7);
+
+    box-shadow:
+        0 0 10px rgba(255, 87, 34, 0.6),
+        0 0 25px rgba(255, 87, 34, 0.4),
+        inset 0 0 15px rgba(255, 87, 34, 0.2);
+
+}
+
+
+/* =========================================
+   🍥 ANIMACIÓN DEL LOGO
+========================================= */
+
+.logo.chakra-hover:hover {
+
+    transform: scale(1.08);
+
+}
+
+
+/* =========================================
+   ✨ PEQUEÑAS PARTÍCULAS DE CHAKRA
+========================================= */
+
+.chakra-particle {
+
+    position: fixed;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #ff5722;
+
+    pointer-events: none;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 0 5px #ff5722,
+        0 0 12px rgba(255, 87, 34, 0.7);
+
+    animation: chakraParticle 0.8s ease-out forwards;
+
+}
+
+
+@keyframes chakraParticle {
+
+    0% {
+
+        transform:
+            translate(0, 0)
+            scale(1);
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform:
+            translate(var(--x), var(--y))
+            scale(0);
+
+        opacity: 0;
+
+    }
+
+}
+/* =========================================
+   🖼️ VISOR DE FOTOGRAFÍAS
+========================================= */
+
+.memory img {
+
+    cursor: pointer;
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+
+}
+
+
+.memory img:hover {
+
+    transform: scale(1.03);
+
+    filter:
+        brightness(1.1)
+        drop-shadow(0 0 15px rgba(255, 87, 34, 0.5));
+
+}
+
+
+/* Fondo oscuro */
+
+.visor-foto {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.92);
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2000;
+
+    padding: 40px;
+
+    backdrop-filter: blur(8px);
+
+}
+
+
+/* Cuando está abierto */
+
+.visor-foto.activo {
+
+    display: flex;
+
+}
+
+
+/* Foto grande */
+
+.visor-foto img {
+
+    max-width: 90%;
+
+    max-height: 85vh;
+
+    object-fit: contain;
+
+    border: 2px solid rgba(255, 87, 34, 0.7);
+
+    box-shadow:
+        0 0 20px rgba(255, 87, 34, 0.4),
+        0 0 60px rgba(255, 87, 34, 0.2);
+
+    animation: aparecerFoto 0.35s ease;
+
+}
+
+
+/* Botón X */
+
+.cerrar-foto {
+
+    position: absolute;
+
+    top: 25px;
+
+    right: 35px;
+
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 50px;
+
+    cursor: pointer;
+
+    line-height: 1;
+
+    transition: 0.3s;
+
+}
+
+
+.cerrar-foto:hover {
+
+    color: #ff5722;
+
+    transform: rotate(90deg) scale(1.1);
+
+}
+
+
+/* Animación */
+
+@keyframes aparecerFoto {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(0.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+/* Móvil */
+
+@media (max-width: 600px) {
+
+    .visor-foto {
+
+        padding: 20px;
+
+    }
+
+    .visor-foto img {
+
+        max-width: 95%;
+
+        max-height: 80vh;
+
+    }
+
+    .cerrar-foto {
+
+        right: 20px;
+
+        top: 15px;
+
+    }
+
+}
